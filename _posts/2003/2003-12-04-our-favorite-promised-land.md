@@ -9,6 +9,7 @@ excerpt: >-
   This still, chilly December day with just a bit of snow on the ground was perfect for hunting a tri-station and benchmark in Promised Land State Park.
 geocaches: false
 surveymarks: true
+tracklog: 04DEC03.gpx
 post_id: 2027
 layout: post
 galleries:
@@ -26,4 +27,6 @@ galleries:
 This still, chilly December day with just a bit of snow on the ground was perfect for hunting a tri-station and benchmark in Promised Land State Park. We found U 234 and PROMISED easily enough, but M 237, which has a very confusing description, eluded us.
 
 {% include gallery.html gallery_id="gallery1" class="" %}
+
+{% include tracklog.html %}
 

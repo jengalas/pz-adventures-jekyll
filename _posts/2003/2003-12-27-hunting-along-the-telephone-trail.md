@@ -9,6 +9,7 @@ excerpt: >-
   Continuing our adventures in Promised Land State Park, today we unraveled some confusing descriptions to find three marks in the 237 series.
 geocaches: false
 surveymarks: true
+tracklog: 27DEC03.gpx
 post_id: 2049
 layout: post
 galleries:
@@ -25,3 +26,5 @@ galleries:
 ---
 
 We've been spending a lot of time in Promised Land State Park this December.  Today we managed to find a benchmark that we missed last time, as well as two more in the same series.
+
+{% include tracklog.html %}
