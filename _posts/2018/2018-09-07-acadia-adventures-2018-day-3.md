@@ -70,8 +70,6 @@ galleries:
       alt: Here the Van Santvoord trail emerges onto open ledges ...
     - filename: '20180907_133510'
       alt: … and provides a splendid ocean view.
-    - filename: P1040292
-      alt: At the Triad Summit where the trail once met with other island paths
   gallery3:
     images:
     - filename: P1040301
@@ -143,13 +141,15 @@ As is typical for this area of MDI, the lower section of the mountain where the 
 
 One brushy, overgrown section gave us some trouble and I had to bushwhack around a little bit before spotting a cairn—but that cairn put us right back on track. Soon we popped out onto a nice smooth ledge with a line of cairns leading off into the distance along the rock. A robin hopped onto one cairn as if to say, "This is the way!" It wasn't until we reached the cairn in the middle of the line that we realized we had just made the connection to the current Triad Trail. We had done it! I can't even explain how thrilling this was!
 
-{% include tracklog.html %}
+{% include image.html filename="P1040292clx.jpg" thumb="P1040292b.jpg" caption="At the Triad Summit where the trail once met with other island paths" %}
 
 To conclude our hike, we took the existing Triad Trail to Hunters Brook, down to Triad Pass and then northwest to Jordan-Bubble Ponds Path which we followed down to the loop road, where the Jordan Pond bus came by almost immediately to take us back to the visitors center. What a great day!!! On our next visit to this area, we'll have to complete the abandoned trail by searching for the short section south of the carriage road, between the carriage road and the old Wildwood Farm Road. I understand that there's at least one more stone staircase in that section.
 
+{% include tracklog.html %}
+
 We cleaned ourselves up and rested in our room for a while before heading back to the Black Friar for supper. It was kind of a weird situation, for some reason (work being done earlier in the day in the kitchen? That was the explanation we received.) the dinner specials weren't available until 5:00pm even though the restaurant opened at 4:00pm for dinner. It was only 4:45 so we had a bit of a wait, but when everything finally came out it was fantastic. Rich had the salmon with ginger soy glaze, asparagus and garlic rice pilaf. I had the fish tacos, which were so light and crispy! Our strenuous hike made us very thirsty so the beer went down quickly (wheat beer for Rich and "green warden" made with spruce tips for me). I loved it. We couldn't resist the blueberry pie for dessert either, and it was a fine specimen! I'm reminded every time how much more flavor the wild blueberries have than the cultivated ones. The crust was superb too; Rich really really liked it! It just had a unique flavor, was nice and thin and not sweet.
 
-{% include gallery.html gallery_id="gallery3" %}
+{% include gallery.html gallery_id="gallery3" class="special2" %}
 
 We emerged into what had become a very chilly, windy evening. It was already too windy for our traditional stroll along the waterfront, so we walked around town for a bit instead. Stuffed as we were, we still savored the aroma coming from Rosalie's Pizza. We checked out the Rock and Art shop, full of fossils and other weird curiosities, which has moved down the block a few buildings from the previous building they rented. As usual, we discovered some really cool items in the shop, including some small cactuses. 
 
