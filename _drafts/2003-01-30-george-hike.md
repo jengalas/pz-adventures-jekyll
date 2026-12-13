@@ -6,9 +6,7 @@ I walked over to the trails at the end of the neighborhood.  At first it was a v
 
   
 
- 
-
-  
+ start.jpg  
 
 ~Not too much snow, and there were some tracks already on the trail.  The sun was shining!~ 
 
@@ -20,7 +18,7 @@ I went in to the first intersection at the bottom of the hill, and that's where 
 
  
 
-  
+  ice.jpg
 
 ~Here there was a little frozen "waterfall" and you can probably guess how slippery this spot was.  In fact, I had to make a detour around to the right, through the woods (where it was still slippery, but at least I wasn't putting my full weight on a shelf of solid ice).~ 
 
@@ -28,7 +26,7 @@ I went in to the first intersection at the bottom of the hill, and that's where 
 
  
 
-  
+  ice2.jpg
 
 ~Two of the themes for the day -- ice and snow!~  
 
@@ -50,7 +48,7 @@ Not long after, I reached a 4 way intersection, where Rich and I went to the rig
 
  
 
-  
+  tracks.jpg
 
 ~As you can see, it's almost untouched.  (Well, it was.)  Just some deer tracks there.~ 
 
@@ -58,7 +56,7 @@ Not long after, I reached a 4 way intersection, where Rich and I went to the rig
 
  
 
-  
+  view.jpg
 
 ~Getting closer to the "Chute of Death" which I will explain in a minute.  Some areas near here remind me a lot of Cary Mountain, the mountain (across the highway from the Archbald Pothole) with the famous ledge where Rich and I would meet for breakfast in the summer.~ 
 
@@ -70,7 +68,7 @@ I kept going, descending at this point and realizing just how slippery it was.  
 
  
 
-  
+  butt.jpg
 
 ~You can see my tracks there (if you really wanted to look ;))~ 
 
@@ -80,9 +78,8 @@ After that, I had a relatively easy (very short!) walk on Ore Mine Road (I will 
 
   
 
- 
-
   
+almostthere.jpg
 
 ~Finally, almost there!  The ground is starting to level off here.~ 
 
@@ -104,7 +101,7 @@ Continued...
 
  
 
-  
+  notgeorge.jpg
 
 ~"George" (the code name of the benchmark) is here somewhere -- probably right underfoot -- but there was no way I was going to find him or his accompanying reference marks today.  Someday in the spring or summer!  Mountains all around; Montage is in the distance. ~  
 
@@ -115,7 +112,7 @@ After that, I headed back down the mountain, mostly the way I'd come up.  Nothin
   
 
  
-
+oreminerd.jpg
   
 
 ~Ore Mine Road.  I saw plenty of this.  Almost too much!  I was wondering when the Lake was going to appear.~ 
@@ -124,7 +121,7 @@ After that, I headed back down the mountain, mostly the way I'd come up.  Nothin
 
  
 
-  
+  civilization.jpg
 
 ~I have to admit I was much comforted by the sight of these very unnatural "rocks".  Civilization must be near!~ 
 
