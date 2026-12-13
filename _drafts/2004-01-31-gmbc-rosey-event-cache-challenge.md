@@ -10,6 +10,7 @@ excerpt: >-
   
 geocaches: false
 surveymarks: false
+tracklog: 31JAN04.gpx
 post_id: 14740
 layout: post   
 galleries:
@@ -90,4 +91,6 @@ Cheers, and ... Think Spring!
 Here are some photos of Rich's and my adventures on January 31.
 
 {% include gallery.html gallery_id="gallery1" class="2by2" %}
+
+{% include tracklog.html %}
 

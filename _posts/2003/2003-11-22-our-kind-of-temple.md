@@ -10,6 +10,7 @@ excerpt: >-
   An easy geocache hunt at Moon Lake County Park (a great place for mountain biking!) was followed by a trek through a cemetery and open woods to triangulation station TEMPLE atop the Shickshinny Mountain ridge. 
 geocaches: true
 surveymarks: true
+tracklog: 22NOV03.gpx
 post_id: 2053
 layout: post
 galleries:
@@ -29,3 +30,5 @@ galleries:
 ---
 
 An easy geocache hunt at Moon Lake County Park (a great place for mountain biking!) was followed by a trek through a cemetery and open woods to triangulation station TEMPLE atop the Shickshinny Mountain ridge. This late-November day was even nice enough for a nap on the mountaintop overlooking Nanticoke.
+
+{% include tracklog.html %}
