@@ -5,6 +5,7 @@ date: 2026-10-25
 categories: 
   - hiking
   - survey mark hunting
+surveymarks: true
 tracklog: 25OCT26.gpx 
 post_id: 14796
 layout: post      
