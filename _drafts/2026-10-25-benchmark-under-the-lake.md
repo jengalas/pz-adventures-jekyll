@@ -5,6 +5,7 @@ date: 2026-10-25
 categories: 
   - hiking
   - survey mark hunting
+tracklog: 25OCT26.gpx 
 post_id: 14796
 layout: post      
 galleries:
@@ -39,4 +40,6 @@ featured_image: three_bridges_pano1vx.jpg
 {% include image.html filename="three_bridges_pano1vx.jpg" thumb="three_bridges_pano1b.jpg" caption="" %}
 
 {% include gallery.html gallery_id="gallery1" class="" %}
+
+{% include tracklog.html %}
 
