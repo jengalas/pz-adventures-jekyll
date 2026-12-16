@@ -1,5 +1,5 @@
 ---
-title: "Not GEORGE: A First Attempt"
+title: "By GEORGE: A First Attempt"
 author: Zhanna
 date: 2003-01-30
 categories:
@@ -77,6 +77,8 @@ I explained to them what I'd been doing, and they probably thought I was nuts (b
 {% include tracklog.html %}  
 
 And here's the map of my travels... the purple arrows show the direction of travel.  The green heart is the "chute of death," and the flower indicates the spillway bridge at the Lake, where I met the girl and guy.  The 4 way intersection, GEORGE, and the Finger are all labeled. 
+
+{% include image.html filename="george-hike-map.png" thumb="george-hike-mapb.png" caption="Map of today's travels, with features highlighted" %}
 
 
 
