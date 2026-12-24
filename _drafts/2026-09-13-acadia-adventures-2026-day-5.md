@@ -8,6 +8,7 @@ categories:
   - '2026'
   - abandoned trails
   - hiking
+tracklog: 13SEP26-wpt.gpx 
 post_id: 14784
 layout: post                                        
 ---
@@ -51,6 +52,8 @@ I returned to the parking area, and while it seemed that the old road may have c
 We continued a short distance along the Park Loop Road to another pulloff, where Rich wanted to look around to see if there was a trailhead sign (just wondering why the pulloff was there). We didn't see any signs, but I looked to my right and saw a clear path heading into the woods! I had to follow it to see where it went.
 
 It continued on, and eventually reached the Stratheden Path. And just about 150 feet beyond that path was one of the cairns that we had found years ago, that marked the path to the Kebo steps! So cool to have made this connection. There was a small piece of orange flagging tape tied around a tree near the cairn, so someone else must be marking it for their own use as well. I don't know if the trail we found was ever a historical trail or just a modern shortcut trail that locals use, but either way, we'll put it on our map! Could it have been part of the Kebo Mountain east side trail (#374 in Pathmakers)?
+
+{% include tracklog.html %}
 
 As soon as I returned to the car and we began driving the Park Loop Road again, it began to sprinkle. I was so glad to at least have finished up the adventure we had in mind for today. We drove through some light showers as we made our way back to town.
 

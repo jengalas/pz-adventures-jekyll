@@ -6,13 +6,14 @@ categories:
   - travel
   - acadia
   - '2026'
+tracklog: 12SEP26.gpx
 post_id: 14783
 layout: post                                        
 ---
 
 got up at 5:45, headed down to Table Salt just before 7:00am. Cold but sunny day that would warm up quickly. I had to pee so after hanging around the start line for a while (no Judy!) I took a quick warm-up run down to the public restrooms near the waterfront (for the cruisers). This did help get me loosened up and also free of pee for the whole race. I'm glad Rich suggested it.
 
-
+{% include tracklog.html %}
 
 Our breakfast (which really felt like lunch to me, even though I realized while we were eating that it was only 9:15am) was at Sunrise, thanks to a gift card from my father and Lucy. Rich ordered his favorite, the veggie lover's crepe, and I went with the banana Nutella one in honor of my father. (We've started calling it the Dave special.) The cafe was busy but we still had an enjoyable breakfast, and then we took a long, slow walk along West Street back to our room.
 

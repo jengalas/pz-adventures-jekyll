@@ -33,6 +33,8 @@ I had in my GPS a waypoint from GPSAcadia from 15 years ago that indicated a few
 
 When we left Lake Wood, Rich said that there was some reason he wanted to go back via Eagle Lake Road, although he couldn't remember at the time what the reason was. "Ah!" he said when we neared the Eagle Lake carriage road parking lot. IT was the entrance to Breakneck ROad, on the southern end. We had been trying to recall last night if the road was still gated, and if there was still a sign saying that snowmobiles are allowed on the road. I couldn't see it on the street view, so we had to check it out in person. And yes, Rich's memory was correct. There is still a gate with the sign, just as he'd thought.
 
+{% include tracklog.html %}
+
 We drove back to town via the YMCA, hoping to catch the last of the vendors at the farmers market, even though ti was already 12:20 and the market closes at noon. A few vendors were still there, packing up, but we didn't see Sunset Acres farm among them. We were really hoping for more goat cheese! 
 
 After we got back to the room I even went back down to A&B Naturals to see if by some chance Sunset Acres had dropped off some cheese while they were in town for the market. No, said the woman at the register, but it's supposed to be coming soon. It's her favorite cheese too and she misses it!

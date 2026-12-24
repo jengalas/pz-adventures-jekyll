@@ -20,13 +20,15 @@ We thought we'd check out the situation near the DUck Brook Bridge first. If it 
 
 I emerged on the carriage road near the eastern reaches of Witch Hole Pond and then continued on, stopping at a few points to see if I could locate any pitcher plants. I didn't see any, even though I know we've found them here in the past. I did see a beaver in Witch Hole Pond. 
 
-I was really enjoying running the rolling hills of the carriage roads, and the coordinates for the quarry came up almost too soon. I must have benen significantly off last year, because this time it only took about 3 minutes of wandering through the brush to spot the large opening in the trees, and then to work my way over to the HUGE quarry. I don't know how you could miss it! It was very interesting and looked a lot like Dorr's quarry that we visited a few years ago.
+I was really enjoying running the rolling hills of the carriage roads, and the coordinates for the quarry came up almost too soon. I must have been significantly off last year, because this time it only took about 3 minutes of wandering through the brush to spot the large opening in the trees, and then to work my way over to the HUGE quarry. I don't know how you could miss it! It was very interesting and looked a lot like Dorr's quarry that we visited a few years ago.
 
 I was feeling like I wanted more than the 1 kilometer that would remain in my run after the quarry if I continued in the counterclockwise direction, so instead I decided to double back and retrace my steps instead. I had never run the loop in the clockwise direction, so it was all basically new. STill enjoyed the rolling hills and the sights along the way, including a turtle nest that apparently all the baby turtles had escaped from, since I saw a group of discarded egg shells.
 
-I took the Fern Path back toward the bridge, and happened to run into Rich on the way! He had decided to do a photo walk along the trail, and he was susprirsed to see me coming in this direction. I'm doubly glad now thatI went that way because otherwise it might have taken a little while to find him.
+I took the Fern Path back toward the bridge, and happened to run into Rich on the way! He had decided to do a photo walk along the trail, and he was surprised to see me coming in this direction. I'm doubly glad now thatI went that way because otherwise it might have taken a little while to find him.
 
-I finished out my 9km+ run while he took a slow walk back to the bridge. We walked down toward the brook, whichis low this year, and took a few photos. 
+I finished out my 9km+ run while he took a slow walk back to the bridge. We walked down toward the brook, which is low this year, and took a few photos. 
+
+{% include tracklog.html %}
 
 After the run, I was feeling in need of protein (that is my excuse, anyway) so I suggested getting a lobster crepe at Sunrise Cafe. Rich dropped me off and waited somewhere on the pier while I waited in the very long line at Sunrise.
 

@@ -10,6 +10,7 @@ categories:
   - hiking
   - survey mark hunting
 surveymarks: true
+tracklog: 14SEP26-wpt.gpx
 post_id: 14785
 layout: post                                        
 ---
@@ -35,6 +36,8 @@ The directions in the book were accurate enough that we knew right away when we 
 Marchon was right, this certainly offers a payoff for such a simple hike! There are views of Champlain, where we could actually watch people as they climbed up the Precipice Trail - no technical climbers on the main slabs, though, and there is even a partially-obstructed view over the bay which Marchon didn't mention. The best part by far, though, was that we had the place entirely to ourselves, and it was so quiet and peaceful. This is what we come here for, and it's increasingly hard to find.
 
 The wind was insane but the sun was warm and the air was warming by the minute. We loved our time on top of Cranberry Hill. Our walk back along the path was also very peaceful, and we even saw a garter snake out basking just south of the little bridge over the marsh. He was red-chocolatey brown and beautiful! He stared at us for a second but took off back into the weeds as soon as we reached for the camera. He sure has a great spot here, with everything a snake could need.
+
+{% include tracklog.html %}
 
 on our way back into town, Rich stopped at A&B Naturals so I could pick up some crackers to enjoy with our goat cheese. They have so mcuh great stuff in that tiny store! Even crackers, just way too many to choose from. I ended up with plain Sesmark rice crackers and standard sea salt Firehook crackers, in addition to Better with Buckwheat Maine crisps (blueberry and walnut variety). I had to get them! Believe it or not, Rich even really liked the buckwheat crackers and would like to try some of their other flavors (Which they supposedly stock at Wegmans) and mayube even their plan buckwheat crackers.
 

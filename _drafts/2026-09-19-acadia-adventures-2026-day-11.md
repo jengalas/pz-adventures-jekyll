@@ -35,6 +35,7 @@ Still no steps, but I happened to look to my left and what did i spot but a BENC
 
 I called Rich at this point, once I had cell service back, to let him know I was on my way back. And I made pretty good time, since I'mn already familiar with these roads and trails. I stopped again at Fawn Pond just to see if this time I could spot a pitcher plant, which I know we've seen here in teh past, but I didn't see any today. Just so many sundews! I ran most of the path back to teh parking area, and Rich was just putting his things back into the car when I greeted him. Great exploration! And it sounded like he had a nice morning reading and relaxing, too.
 
+{% include tracklog.html %}
 
 We finally found the benchmark that has eluded us for decades! After I finished my hike at Lake Wood, Rich asked if there was anything else I wanted to do this afternoon. I suggested taking a drive by #756 Eagle Lake Road, just in case the property owner was home, and he was game for that. I was so glad that I had printed out the datasheet this morning, just in case!
 
